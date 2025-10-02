@@ -45,8 +45,8 @@ set options=-d %paks% -m %mappings% -g GAME_UE5_1 -o %out% -e
 %exe% %options% -i %~dp0\assetlist.txt
 ```
 
-`assetlist.txt` (ini headers are unused for now):
-```txt
+`assetlist.txt` (ini headers are left from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export), they are unused for now):
+```ini
 # game data is packed to bin since 1.6, use https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
 
 [Text]
@@ -62,7 +62,7 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 
 Export Supraworld assets:
 
-```cmd
+```ini
 set exe=CUE4Parse.CLI.exe
 set gamePath=E:\Games\Supraworld\Supraworld.7925\Supraworld
 set mappings="%gamePath%\Binaries\Win64\ue4ss\Mappings.usmap"
