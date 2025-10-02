@@ -76,6 +76,8 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 
 ### Supraworld
 
+Nothing fancy, but it can export HDR images (I convert them with imagemagick) and track versions using wildcards.
+
 ```ini
 set exe=CUE4Parse.CLI.exe
 set gamePath=E:\Games\Supraworld\Supraworld.7925\Supraworld
