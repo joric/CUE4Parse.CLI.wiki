@@ -73,7 +73,7 @@ set options=-d %paks% -m %mappings% -g GAME_UE5_6 -o %out%
 %exe% %options% -e -i %~dp0\assetlist.txt
 ```
 
-`assetlist.txt` (You can use * and ? wildcards. Asset extension is not necessary.)
+`assetlist.txt` (You can use * and ? wildcards. Asset extension, i.e. `.uasset` is optional.)
 ```ini
 [Text]
 Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.umap
