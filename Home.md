@@ -29,3 +29,4 @@ Options:
 * https://github.com/FabianFG/CUE4Parse (Original CUE4Parse)
 * https://github.com/CrystalFerrai/Ue4Export (CUE4Parse-based asset explorer)
 * https://github.com/luk-gg/UnrealExporter (CUE4Parse-based Batch file exporter)
+* https://github.com/joric/stalker/tree/main/scripts (CUE4Parse CLI usage example)
