@@ -2,7 +2,7 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/jo
 
 At the time, neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting awkward and complicated. I built this tool to fill that gap.
 
-* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases (Built with `dotnet build CUE4Parse.CLI.csproj -c Release`).
+* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases (`dotnet build CUE4Parse.CLI.csproj -c Release`).
 
 ## Options
 
