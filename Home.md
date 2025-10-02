@@ -1,6 +1,6 @@
 Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
-Command Line interface for CUE4Parse
+Command Line interface for CUE4Parse. Build with `dotnet build CUE4Parse.CLI.csproj -c Release`. 
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases
 
@@ -93,6 +93,11 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 Paths without wildcards are processed much faster (especially for large games with many files).
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
+
+## TODO
+
+* Forced format support (currently auto only).
+* Packing everything into a single executable.
 
 ## References
 
