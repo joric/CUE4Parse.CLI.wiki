@@ -63,8 +63,6 @@ if exist %~dp0\missing_files.txt (
 
 * `assetlist.txt`:
 ```ini
-# game data is packed to bin since 1.6, use https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
-
 [Text]
 Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap
 
