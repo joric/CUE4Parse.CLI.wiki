@@ -28,9 +28,9 @@ Options:
 
 ## References
 
-* https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd (CUE4Parse.CLI usage example)
+* https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd CUE4Parse.CLI usage example
 * https://github.com/joric/maps/wiki/Stalker-2#development Stalker 2 Interactive Map wiki
-* https://github.com/FabianFG/CUE4Parse (Original CUE4Parse)
-* https://github.com/cnnrduncan/CUE4Parse (CUE4Parse CLI tool for Rust integration)
-* https://github.com/CrystalFerrai/Ue4Export (CUE4Parse-based asset explorer)
-* https://github.com/luk-gg/UnrealExporter (CUE4Parse-based Batch file exporter)
+* https://github.com/FabianFG/CUE4Parse Original CUE4Parse
+* https://github.com/cnnrduncan/CUE4Parse CUE4Parse CLI tool for Rust integration
+* https://github.com/CrystalFerrai/Ue4Export CUE4Parse-based asset explorer
+* https://github.com/luk-gg/UnrealExporter CUE4Parse-based Batch file exporter
