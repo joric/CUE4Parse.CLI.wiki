@@ -1,4 +1,4 @@
-Welcome to the CUE4Parse wiki!
+Welcome to the CUE4Parse.CLI wiki!
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases
 
