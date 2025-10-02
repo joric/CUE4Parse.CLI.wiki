@@ -42,7 +42,7 @@ CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, 
 
 The `missing_files.txt` is a list of about a thousand map segments, this was the first real use case. Exporting all 80k umap files takes about 2 hours and 70 Gb of disk space, with a list of a few hundred selected segments it becomes virtually instant.
 
-Proprietary Stalker 2 config files (.cfg) is packed into cfg.bin since 1.6, but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
+Proprietary Stalker 2 config files (`.cfg`) is now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
 ```cmd
 rem download CUE4Parse.CLI here: https://github.com/joric/CUE4Parse.CLI
