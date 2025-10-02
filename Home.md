@@ -40,7 +40,7 @@ Asset lists support ini-like headers (unused for now, remained from remain from 
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
-Package extensions, i.e. `.umap` and `.uasset` are optional, but I still use them in asset lists, for no particular reason.
+Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still use them in asset lists, for no particular reason.
 
 ```cmd
 rem download CUE4Parse.CLI here: https://github.com/joric/CUE4Parse.CLI
