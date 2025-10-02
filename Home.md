@@ -36,6 +36,8 @@ Options:
 
 * Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
 
+This pipeline was actually the whole point. Exporting all 80k .umap files takes around 2 hours and 70 GB of disk space, but with a list of a few hundred referenced segments, it’s virtually instant. The missing_files.txt contains only the segments the map actually needed.
+
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
 Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists, just for clarity.
@@ -72,8 +74,6 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
-
-The `missing_files.txt` is a list of about a thousand map segments, this was the first real use case. Exporting all 80k umap files takes about 2 hours and 70 Gb of disk space, with a list of a few hundred selected segments it becomes virtually instant.
 
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
