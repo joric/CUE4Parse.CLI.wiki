@@ -82,7 +82,7 @@ Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6),
 
 * Supraworld wiki: https://github.com/joric/supraworld/wiki/
 
-Nothing fancy, but it can export HDR images (I convert them with imagemagick [here](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and match file version with the wildcards.
+Nothing fancy, but it can export HDR images (I convert them with [imagemagick](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and match file version with the wildcards.
 
 ```ini
 set exe=CUE4Parse.CLI.exe
