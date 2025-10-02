@@ -1,4 +1,4 @@
-Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
+Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
 Command Line interface for CUE4Parse
 
@@ -33,7 +33,6 @@ Options:
 ## References
 
 * https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd CUE4Parse.CLI usage example
-* https://github.com/joric/maps/wiki/Stalker-2#development Stalker 2 Interactive Map wiki
 * https://github.com/FabianFG/CUE4Parse Original CUE4Parse
 * https://github.com/cnnrduncan/CUE4Parse CUE4Parse CLI tool for Rust integration
 * https://github.com/CrystalFerrai/Ue4Export CUE4Parse-based asset explorer
