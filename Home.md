@@ -34,6 +34,8 @@ Options:
 
 ### Stalker 2
 
+* Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
+
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
 Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists, just for clarity.
@@ -77,6 +79,8 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
 ### Supraworld
+
+* Supraworld wiki: https://github.com/joric/supraworld/wiki/
 
 Nothing fancy, but it can export HDR images (I convert them with imagemagick [here](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and matches file versions with wildcards.
 
