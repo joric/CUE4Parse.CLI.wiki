@@ -36,7 +36,7 @@ Options:
 
 * Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
 
-This pipeline was the whole point. Exporting all 80k .umap files takes around 2 hours and 70 GB, but with a few hundred referenced segments, it’s virtually instant. The missing_files.txt lists only segments actually used.
+This pipeline was the whole point. Exporting all 80k .umap files takes around 2 hours and 70 GB, but with a few hundred referenced segments, it’s virtually instant. The missing_files.txt lists only segments that are actually used.
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
