@@ -1,5 +1,7 @@
 Welcome to the CUE4Parse.CLI wiki!
 
+Command Line interface for CUE4Parse
+
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases
 
 ## Options
