@@ -40,7 +40,7 @@ Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
-The `missing_files.txt` is a list of about a thousand map segments, this was the first real use case. Exporting all 80k umap files were taking about 2 hours and 70 Gb of disk space, with a list of selected segments it becomes virtually instant.
+The `missing_files.txt` is a list of about a thousand map segments, this was the first real use case. Exporting all 80k umap files were taking about 2 hours and 70 Gb of disk space, with a list of a few hundred selected segments it becomes virtually instant.
 
 ```cmd
 rem download CUE4Parse.CLI here: https://github.com/joric/CUE4Parse.CLI
