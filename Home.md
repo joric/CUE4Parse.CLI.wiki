@@ -34,7 +34,7 @@ Options:
 
 ### Stalker 2
 
-Asset lists support ini-like headers (unused for now, remained from remain from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
+Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
 Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists for clarity.
 
