@@ -1,8 +1,8 @@
 Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
-Command Line interface for CUE4Parse. Build with `dotnet build CUE4Parse.CLI.csproj -c Release`. 
+At the time, neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting awkward and complicated. I built this tool to fill that gap.
 
-* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases
+* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases (Built with `dotnet build CUE4Parse.CLI.csproj -c Release`).
 
 ## Options
 
