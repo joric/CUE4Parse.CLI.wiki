@@ -1,6 +1,6 @@
 Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
-At the time, neither CUE4Parse nor FModel had CLI or RPC interfaces, which could make exporting tedious and awkward. I built this tool to fill that gap, so I wouldn’t have to rebuild for every game or be limited to a GUI.
+Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which makes exporting tedious and awkward. I built this tool to fill that gap, so I don’t have to rebuild for every game or rely solely on a GUI.
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases (`dotnet build CUE4Parse.CLI.csproj -c Release`).
 
