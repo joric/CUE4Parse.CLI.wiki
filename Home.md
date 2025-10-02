@@ -98,7 +98,7 @@ CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, 
 
 * Forced format support (currently auto only).
 * Packing everything into a single executable.
-* Better logging and stats (CUE4Parse is too verbose).
+* Better logging and stats.
 
 ## References
 
