@@ -30,6 +30,60 @@ Options:
   -?, -h, --help                                Show help and usage information
 ```
 
+## Examples
+
+Export Stalker 2 assets:
+
+```cmd
+set exe=CUE4Parse.CLI.exe
+set out=C:\Temp\Exports
+set gamePath=E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Editon-InsaneRamZes\
+set mappings="%gamePath%\Stalker2.usmap"
+set paks="%gamePath%\Stalker2\Content\Paks"
+set options=-d %paks% -m %mappings% -g GAME_UE5_1 -o %out% -e
+
+%exe% %options% -i %~dp0\assetlist.txt
+```
+
+`assetlist.txt` (ini headers are unused for now):
+```txt
+# game data is packed to bin since 1.6, use https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653
+
+[Text]
+Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap
+
+[Texture]
+Stalker2/Content/GameLite/FPS_Game/UI/UIIcons/Markers/*
+Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
+
+[Raw]
+Stalker2/Content/GameLite/*GameData*/*.cfg
+```
+
+Export Supraworld assets:
+
+```cmd
+set exe=CUE4Parse.CLI.exe
+set gamePath=E:\Games\Supraworld\Supraworld.7925\Supraworld
+set mappings="%gamePath%\Binaries\Win64\ue4ss\Mappings.usmap"
+set paks="%gamePath%\Content\Paks"
+set out=C:\Temp\Exports
+set options=-d %paks% -m %mappings% -g GAME_UE5_6 -o %out%
+
+%exe% %options% -e -i %~dp0\assetlist.txt
+```
+
+`assetlist.txt` (You can use * and ? wildcards. Asset extension is not necessary.)
+```txt
+[Text]
+Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.umap
+
+[Texture]
+Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
+```
+
+CUEParse.CLI supports .hdr images and (small) virtual textures (use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT.
+
 ## References
 
 * https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd CUE4Parse.CLI usage example
