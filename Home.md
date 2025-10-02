@@ -36,7 +36,7 @@ Options:
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
-Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists for clarity.
+Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists, just for clarity.
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
