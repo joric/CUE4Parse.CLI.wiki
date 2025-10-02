@@ -76,7 +76,7 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 
 ### Supraworld
 
-Nothing fancy, but it can export HDR images (I convert them with imagemagick) and track versions using wildcards.
+Nothing fancy, but it can export HDR images (I convert them with imagemagick) and match file versions with wildcards.
 
 ```ini
 set exe=CUE4Parse.CLI.exe
