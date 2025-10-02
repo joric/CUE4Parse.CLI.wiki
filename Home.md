@@ -98,6 +98,7 @@ CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, 
 
 * Forced format support (currently auto only).
 * Packing everything into a single executable.
+* Better stats and logging.
 
 ## References
 
