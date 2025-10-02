@@ -82,6 +82,8 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
 
+Files without wildcards are processed much faster (especially for large games with many files).
+
 CUEParse.CLI supports .hdr images and (small) virtual textures (use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT.
 
 ## References
