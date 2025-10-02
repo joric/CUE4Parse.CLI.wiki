@@ -4,7 +4,7 @@ Welcome to the CUE4Parse wiki!
 
 ## Options
 
-```sh
+```txt
 Description:
   CUE4Parse CLI tool
 
