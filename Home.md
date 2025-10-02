@@ -1,4 +1,4 @@
-Welcome to the CUE4Parse.CLI wiki!
+Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
 Command Line interface for CUE4Parse
 
