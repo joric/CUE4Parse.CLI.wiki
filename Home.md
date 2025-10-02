@@ -1,0 +1,31 @@
+Welcome to the CUE4Parse wiki!
+
+```sh
+Description:
+  CUE4Parse CLI tool
+
+Usage:
+  CUE4Parse.CLI [options]
+
+Options:
+  -d, --directory <directory> (REQUIRED)        Path to the game files directory
+  -g, --game-version <game-version> (REQUIRED)  Game version (e.g., GAME_UE5_3) [default: GAME_UE5_LATEST]
+  -m, --mappings <mappings>                     Path to mappings file (.usmap)
+  -k, --aes-key <aes-key>                       AES key in hex format (can be specified multiple times)
+  -l, --list-packages                           List all available packages
+  -p, --object, --package <package>             Package (.asset) path to export (can use wildcards)
+  --package-info                                Get package information
+  -e, --export                                  Export object(s)
+  -o, --output <output>                         Output file path for exports [default: Exports]
+  -f, --output-format <output-format>           Output format (json, png, fbx, etc.) [default: auto]
+  -i, --input <input>                           File with package paths to export (can use wildcards)
+  -w, --overwrite                               Overwrite existing files
+  --version                                     Show version information
+  -?, -h, --help                                Show help and usage information
+```
+
+## References
+
+* https://github.com/FabianFG/CUE4Parse (Original CUE4Parse)
+* https://github.com/CrystalFerrai/Ue4Export (CUE4Parse-based asset explorer)
+* https://github.com/luk-gg/UnrealExporter (CUE4Parse-based Batch file exporter)
