@@ -68,6 +68,8 @@ Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
 Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
+The `missing_files.txt` is a list of about a thousand map segments, this was the first real use case. Exporting all 80k umap files were taking about 2 hours and 70 Gb of disk space, with a list of selected segments it become virtually instant.
+
 ### Supraworld
 
 ```ini
