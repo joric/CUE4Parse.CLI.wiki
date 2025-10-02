@@ -38,7 +38,7 @@ The `missing_files.txt` is a list of about a thousand map segments, this was the
 
 Asset lists support ini-like headers (unused for now, remained from remain from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
-Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still add them in asset lists, for no particular reason.
+Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still add them in asset lists for clarity.
 
 CUEParse.CLI supports .hdr images and (small) virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
