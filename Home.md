@@ -1,5 +1,7 @@
 Welcome to the CUE4Parse wiki!
 
+* Download binary file from releases: https://github.com/joric/CUE4Parse.CLI/releases
+
 ```sh
 Description:
   CUE4Parse CLI tool
