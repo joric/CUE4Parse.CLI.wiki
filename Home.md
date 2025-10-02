@@ -32,7 +32,7 @@ Options:
 
 ## Examples
 
-Export Stalker 2 assets:
+### Stalker 2
 
 ```cmd
 rem download CUE4Parse.CLI here: https://github.com/joric/CUE4Parse.CLI
@@ -68,7 +68,7 @@ Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
 Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
-Export Supraworld assets:
+### Supraworld
 
 ```ini
 set exe=CUE4Parse.CLI.exe
