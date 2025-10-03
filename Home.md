@@ -2,6 +2,8 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/jo
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
+## Disclaimer
+
 Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which makes exporting tedious, awkward, and frustrating. I built this tool to fill that gap, so I don’t have to build custom tools for every game or rely solely on a GUI.
 
 For example, in Stalker 2, exporting all 80k umap files from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred referenced segments, it’s virtually instant. Use `assetlist.txt` to list only umap files that are actually used:
