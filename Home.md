@@ -105,7 +105,6 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ## TODO
 
 * Forced format support (currently auto only).
-* Packing everything into a single executable.
 * Better logging and stats.
 
 ## References
