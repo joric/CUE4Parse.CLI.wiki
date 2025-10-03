@@ -2,6 +2,12 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/jo
 
 Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which makes exporting tedious, awkward, and frustrating. I built this tool to fill that gap, so I don’t have to build custom tools for every game or rely solely on a GUI.
 
+For example, exporting all Stalker 2 80k .umap files in FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred referenced segments, it’s virtually instant. The `missing_files.txt` lists only segments that are actually used.
+
+```cmd
+CUE4Parse.CLI.exe --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o C:\Temp\Exports
+```
+
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
 ## Options
@@ -41,8 +47,6 @@ Run this command in the project directory to build a single file release (the fi
 ### Stalker 2
 
 * Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
-
-This pipeline was the whole point. Exporting all 80k .umap files in FModel takes around 2 hours and 70 GB, but with a few hundred referenced segments, it’s virtually instant. The `missing_files.txt` lists only segments that are actually used.
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
