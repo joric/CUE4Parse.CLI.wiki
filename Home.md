@@ -117,3 +117,4 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 * https://github.com/luk-gg/UnrealExporter CUE4Parse-based Batch file exporter
 * https://github.com/4sval/FModel/discussions/434 CLI and API usage
 * https://github.com/MinshuG/pyUE4Parse Python parser (a bit stale)
+* https://github.com/covalschi/FoxholeModel CLI Modding toolkit for Foxhole
