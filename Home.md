@@ -125,7 +125,7 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ## TODO
 
 * Output format support (currently auto only).
-* Stdout and specified file output for assets.
+* Stdout output support.
 * Pre-unpacked assets support.
 * Better logging and stats.
 
