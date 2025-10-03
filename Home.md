@@ -32,7 +32,7 @@ Options:
 
 ## Build
 
-Use this command in the project directory to build a single file release (the file is copied to the `publish` folder):
+Run this command in the project directory to build a single file release (the file is copied to the `publish` folder):
 
 `dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
 
