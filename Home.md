@@ -8,7 +8,7 @@ For example, in Stalker 2, exporting all 80k umap files from FModel takes around
 CUE4Parse.CLI.exe --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
 ```
 
-You can also use wildcards to export files by mask:
+You can also use wildcards in all paths (including filelists), to export files by mask:
 
 ```cmd
 CUE4Parse.CLI.exe --export -p */Markers/* -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
