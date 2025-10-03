@@ -23,9 +23,9 @@ Options:
   --package-info                                Get package information
   -e, --export                                  Export object(s)
   -o, --output <output>                         Output file path for exports [default: Exports]
-  -f, --output-format <output-format>           Output format (json, png, fbx, etc.) [default: auto]
+  -t, --output-format <output-format>           Output format (json, png, fbx, etc.) [default: auto]
   -i, --input <input>                           File with package paths to export (can use wildcards)
-  -w, --overwrite                               Overwrite existing files
+  -f, --force-overwrite                         Force overwrite existing files
   --version                                     Show version information
   -?, -h, --help                                Show help and usage information
 ```
