@@ -14,10 +14,6 @@ You can also use wildcards in all paths (including filelists), to batch convert 
 CUE4Parse.CLI.exe --export -p */Markers/* -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
 ```
 
-## Releases
-
-* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
-
 ## Options
 
 ```txt
@@ -40,9 +36,14 @@ Options:
   -t, --output-format <output-format>           Output format (json, png, fbx, etc.) [default: auto]
   -i, --input <input>                           File with package paths to export (can use wildcards)
   -f, --force-overwrite                         Force overwrite existing files
+  -v, --verbose                                 Verbose output
   --version                                     Show version information
   -?, -h, --help                                Show help and usage information
 ```
+
+## Releases
+
+* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
 ## Build
 
