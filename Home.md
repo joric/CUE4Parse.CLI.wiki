@@ -11,7 +11,7 @@ CUE4Parse.CLI.exe --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2
 You can also specify wildcards to export files by mask:
 
 ```cmd
-CUE4Parse.CLI.exe --export -p */Markers/* -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
+CUE4Parse.CLI.exe --export -p *UIIcons/Markers/* -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
 ```
 
 ## Releases
