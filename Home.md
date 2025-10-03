@@ -53,7 +53,7 @@ Run this command in the project directory to build a single file release (the fi
 
 ## TODO
 
-* Output format support (currently auto only).
+* Specified output format support (currently auto only).
 * Pre-unpacked assets support.
 * Stdout output support.
 * Better logging and stats.
