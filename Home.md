@@ -102,6 +102,13 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 [Texture]
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
+
+## Build
+
+Use this command to build a single file release:
+
+`dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
+
 ## TODO
 
 * Forced format support (currently auto only).
