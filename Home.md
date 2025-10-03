@@ -45,7 +45,7 @@ Options:
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
-## Build
+## Building
 
 Run this command in the project directory to build a single file release (the file is copied to the `publish` folder):
 
