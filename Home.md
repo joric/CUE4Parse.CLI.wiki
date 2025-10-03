@@ -5,7 +5,7 @@ Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which mak
 For example, exporting all Stalker 2 80k .umap files in FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred referenced segments, it’s virtually instant. The `missing_files.txt` lists only segments that are actually used.
 
 ```cmd
-CUE4Parse.CLI.exe --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o C:\Temp\Exports
+CUE4Parse.CLI.exe --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Exports
 ```
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
