@@ -51,6 +51,13 @@ Run this command in the project directory to build a single file release (the fi
 
 `dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
 
+## TODO
+
+* Output format support (currently auto only).
+* Pre-unpacked assets support.
+* Stdout output support.
+* Better logging and stats.
+
 ## Examples
 
 ### Stalker 2
@@ -121,13 +128,6 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 [Texture]
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
-
-## TODO
-
-* Output format support (currently auto only).
-* Pre-unpacked assets support.
-* Stdout output support.
-* Better logging and stats.
 
 ## References
 
