@@ -30,6 +30,12 @@ Options:
   -?, -h, --help                                Show help and usage information
 ```
 
+## Build
+
+Use this command in the project directory to build a single file release (the file is copied to the `publish` folder):
+
+`dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
+
 ## Examples
 
 ### Stalker 2
@@ -102,12 +108,6 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 [Texture]
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
-
-## Build
-
-Use this command in the project directory to build a single file release (the file is copied to the `publish` folder):
-
-`dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
 
 ## TODO
 
