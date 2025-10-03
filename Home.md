@@ -9,13 +9,13 @@ Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which mak
 For example, in Stalker 2, exporting all 80k umap files from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred referenced segments, it’s virtually instant. Use `assetlist.txt` to list only umap files that are actually used:
 
 ```cmd
-CUE4Parse.CLI --export -i assetlist.txt -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
+CUE4Parse.CLI --export -i assetlist.txt -d Stalker2/Content/Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
 ```
 
 You can also use wildcards in all paths (including filelists), to batch convert packages by mask:
 
 ```cmd
-CUE4Parse.CLI --export -p */Markers/* -d Stalker2\Content\Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
+CUE4Parse.CLI --export -p */Markers/* -d Stalker2/Content/Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
 ```
 
 ## Options
