@@ -135,5 +135,5 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 * https://github.com/CrystalFerrai/Ue4Export CUE4Parse-based asset explorer
 * https://github.com/luk-gg/UnrealExporter CUE4Parse-based Batch file exporter
 * https://github.com/cnnrduncan/CUE4Parse CUE4Parse CLI tool for Rust integration
-* https://github.com/MinshuG/pyUE4Parse CUE4Parse Python rewrite (a bit stale)
+* https://github.com/MinshuG/pyUE4Parse CUE4Parse Python rewrite (very good, but a bit stale)
 * https://github.com/covalschi/FoxholeModel CUE4Parse-based CLI Modding toolkit for Foxhole
