@@ -64,7 +64,7 @@ Run this command in the project directory to build a single file release (the fi
 
 ### Stalker 2
 
-* Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
+* Wiki: https://github.com/joric/maps/wiki/Stalker-2
 * Scripts: https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd
 * Assets: https://github.com/joric/stalker/blob/main/scripts/assetlist.txt
 
@@ -110,7 +110,7 @@ The exporter also supports medium virtual textures (no LFS support in CUE4Parse,
 
 ### Supraworld
 
-* Supraworld wiki: https://github.com/joric/supraworld/wiki/
+* Wiki: https://github.com/joric/supraworld/wiki/
 * Script: https://github.com/joric/supraworld/blob/main/scripts/export_assets.cmd
 * Assets: https://github.com/joric/supraworld/blob/main/scripts/assetlist.txt
 
