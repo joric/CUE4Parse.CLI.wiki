@@ -101,7 +101,7 @@ Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
 Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
-(Sections don't work yet.)
+(Section headers don't work yet, they are just for clarity.)
 
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
