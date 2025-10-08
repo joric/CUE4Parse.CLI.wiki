@@ -138,7 +138,7 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 
 ## Appreciations
 
-Of course, first of all I would like to thank Fabian for the original [CUE4Parse](https://github.com/FabianFG/CUE4Parse) and Valentin for [FModel](https://github.com/4sval/FModel). It's rather weird that they don't have an official CLI or RPC just yet.
+Of course, first of all I would like to thank Fabian for the original [CUE4Parse](https://github.com/FabianFG/CUE4Parse) and Valentin for [FModel](https://github.com/4sval/FModel). It's rather weird that neither CUE4Parse nor FModel have an official CLI or RPC just yet.
 
 I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) it was the main source of inspiration for me. Great tool, but lacks BCD decoding for images and a non-overwrite feature (I tried to post PR's to it but it seems abandoned).
 
