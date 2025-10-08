@@ -6,84 +6,87 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/jo
 
 Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which makes exporting tedious, awkward, and frustrating. I built this tool to fill that gap, so I don’t have to build custom tools for every game or rely solely on a GUI.
 
-For example, in Stalker 2, exporting all 80k umap files from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred segments, it’s virtually instant. Use `assetlist.txt` to convert referenced files only:
-
-```cmd
-CUE4Parse.CLI --export -i assetlist.txt -d Stalker2/Content/Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
-```
-
-You can also use wildcards in all paths (including assset lists), to batch convert by mask:
-
-```cmd
-CUE4Parse.CLI --export -p */Markers/* -d Stalker2/Content/Paks -m Stalker2.usmap -g GAME_UE5_1 -o Out
-```
+For example, in Stalker 2, exporting all 80k umap files from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred segments, it’s virtually instant. Use asset list (-c option) to convert referenced files only.
 
 ## Options
 
 ```txt
 Description:
-  CUE4Parse CLI tool
+  CUE4Parse Command Line Interface
 
 Usage:
-  CUE4Parse.CLI [options]
+  cue4parse [options]
 
 Options:
-  -d, --directory <directory> (REQUIRED)        Path to the game files directory
-  -g, --game-version <game-version> (REQUIRED)  Game version (e.g., GAME_UE5_3) [default: GAME_UE5_LATEST]
-  -m, --mappings <mappings>                     Path to mappings file (.usmap)
-  -k, --aes-key <aes-key>                       AES key in hex format (can be specified multiple times)
-  -l, --list-packages                           List all available packages
-  -p, --object, --package <package>             Package (.asset) path to export (can use wildcards)
-  --package-info                                Get package information
-  -e, --export                                  Export object(s)
-  -o, --output <output>                         Output file path for exports [default: Exports]
-  -t, --output-format <output-format>           Output format (json, png, fbx, etc.) [default: auto]
-  -i, --input <input>                           File with package paths to export (can use wildcards)
-  -f, --force-overwrite                         Force overwrite existing files
-  -v, --verbose                                 Verbose output
-  --version                                     Show version information
-  -?, -h, --help                                Show help and usage information
+  -i, --input-dir <input-dir>        Input game directory
+  -o, --output-dir <output-dir>      Output directory
+  -p, --package <package>            Package path or wildcard pattern (repeatable)
+  -c, --config <config>              Package list (repeatable)
+  -g, --game-version <game-version>  Game version [default: GAME_UE5_LATEST]
+  -k, --key <key>                    AES key in hex format (repeatable)
+  -m, --mappings <mappings>          Mappings file
+  -f, --format <format>              Output format: raw, json, csv [default: auto]
+  -l, --list                         List packages (supports csv format, if specified)
+  -y, --overwrite                    Overwrite existing files
+  -v, --verbose                      Enable verbose output
+  --version                          Show version information
+  -?, -h, --help                     Show help and usage information
+
+
+Examples:
+  Export all package names to a text file:
+    cue4parse -i MyGame -l > packages.txt
+
+  Export a single package to stdout in json format:
+    cue4parse -i MyGame -p Assets/MyAsset.uasset -f json
+
+  Export multiple packages matching wildcard patterns to a directory:
+    cue4parse -i MyGame -p */Textures* -p */Icons* -o Exports
+
+  Export packages from list, overwrite existing files:
+    cue4parse -i MyGame -c packages.txt -o Exports -y
+
 ```
 
 ## Building
 
 Run this command in the project directory to build a single file release (the file is copied to the `publish` folder):
 
-`dotnet publish -c Release --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true`
+`dotnet publish -c Release`
 
 ## TODO
 
-* Custom format support (currently auto only).
 * Pre-unpacked assets support.
-* Stdout output support.
-* Better logging and stats.
 
 ## Examples
 
 ### Stalker 2
 
 * Stalker 2 wiki: https://github.com/joric/maps/wiki/Stalker-2
+* Scripts: https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd
+* Assets: https://github.com/joric/stalker/blob/main/scripts/assetlist.txt
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
 Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists, just for clarity.
 
 ```cmd
-set exe=CUE4Parse.CLI.exe
-set out=C:\Temp\Exports
-set gamePath=E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Edition
-set mappings="%gamePath%\Stalker2.usmap"
-set paks="%gamePath%\Stalker2\Content\Paks"
-set options=-d %paks% -m %mappings% -g GAME_UE5_1 -o %out% -e
+@echo off
+set exe=cue4parse
 
-%exe% %options% -i %~dp0\assetlist.txt
+set out=C:\Temp\Exports
+set root=E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Editon-InsaneRamZes
+set mappings=%root%\Stalker2.usmap
+
+set options=-i "%root%" -m "%mappings%" -g GAME_Stalker2 -o %out% -y
+
+%exe% %options% -c assetlist.txt || exit
 
 rem missing_files.txt is generated by build_markers.py (you need WorldMap_WP.json first)
 
-if exist %~dp0\missing_files.txt (
-	%exe% %options% -i %~dp0\missing_files.txt
+if exist missing_files.txt (
+	%exe% %options% -c missing_files.txt -y
 )
-
 ```
 
 * `assetlist.txt`:
@@ -106,11 +109,15 @@ The exporter also supports medium virtual textures (no LFS support in CUE4Parse,
 ### Supraworld
 
 * Supraworld wiki: https://github.com/joric/supraworld/wiki/
+* Script: https://github.com/joric/supraworld/blob/main/scripts/export_assets.cmd
+* Assets: https://github.com/joric/supraworld/blob/main/scripts/assetlist.txt
 
 Nothing fancy, but it can export HDR images (I convert them with [imagemagick](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and match file version with the wildcards.
 
 ```ini
+@echo off
 set exe=CUE4Parse.CLI.exe
+
 set gamePath=E:\Games\Supraworld\Supraworld.7925\Supraworld
 set mappings="%gamePath%\Binaries\Win64\ue4ss\Mappings.usmap"
 set paks="%gamePath%\Content\Paks"
