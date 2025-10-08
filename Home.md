@@ -138,7 +138,7 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
 
-## Testimonials
+## Acknowledgements
 
 I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) it was the main source of inspiration for me. Great tool, it lacks BCD codec, a non-overwrite feature and image paths are broken (tried to post PR's to it but it seems abandoned).
 
