@@ -146,6 +146,8 @@ Of course, I would also like to thank Fabian for the original [CUE4Parse](https:
 
 Another tool I tested is [UnrealExporter](https://github.com/luk-gg/UnrealExporter) by luk-gg. It seems pretty advanced but has an overcomplicated config. The releases don't support new games. Haven't looked at the sources just yet.
 
+I would also thank MountainFlash for [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse), I used it a lot in the past but it's getting a little bit old now when most games are made in UE5.
+
 ## References
 
 * https://github.com/FabianFG/CUE4Parse Original CUE4Parse
