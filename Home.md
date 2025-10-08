@@ -57,7 +57,7 @@ Run this command in the project directory to build a single file release (the fi
 ## TODO
 
 * Pre-unpacked assets support.
-* Asset lists sections.
+* Asset lists sections support.
 
 ## Examples
 
@@ -102,6 +102,8 @@ Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
 [Raw]
 Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
+
+(Sections don't work yet.)
 
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
