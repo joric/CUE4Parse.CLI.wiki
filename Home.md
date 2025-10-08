@@ -136,6 +136,14 @@ Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.um
 Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 ```
 
+## Appreciations
+
+Of course, first of all I would like to thank Fabian for the original [CUE4Parse](https://github.com/FabianFG/CUE4Parse) and Valentin for [FModel](https://github.com/4sval/FModel). It's rather weird that they don't have an official CLI or RPC just yet.
+
+I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) it was the main source of inspiration for me. Great tool, but lacks BCD decoding for images and a non-overwrite feature (I tried to post PR's to it but it seems abandoned).
+
+Another tool in this ballpark would be [UnrealExporter](https://github.com/luk-gg/UnrealExporter) by luk-gg. It seems pretty advanced but has an overcomplicated config. The releases don't support new games. Haven't looked at the sources just yet.
+
 ## References
 
 * https://github.com/FabianFG/CUE4Parse Original CUE4Parse
