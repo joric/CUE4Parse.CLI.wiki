@@ -8,8 +8,6 @@ Neither CUE4Parse nor FModel have CLI or RPC interfaces at the moment, which mak
 
 For example, in Stalker 2, exporting all 80k umap files from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred segments, it’s virtually instant. You can use this tool to convert selected files only.
 
-It would be great to have the game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
-
 ## Options
 
 ```
@@ -61,6 +59,8 @@ Run this command in the project directory to build a single file release (the fi
 * Pre-unpacked assets support.
 * Multiplatform releases.
 * Asset list sections.
+
+It would be great to have the game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
 ## Examples
 
