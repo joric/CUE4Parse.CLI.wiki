@@ -57,8 +57,8 @@ Run this command in the project directory to build a single file release (the fi
 ## TODO
 
 * Pre-unpacked assets support.
-* Asset lists sections.
 * Multiplatform releases.
+* Asset list sections.
 
 ## Examples
 
