@@ -54,6 +54,8 @@ Run this command in the project directory to build a single file release (the fi
 
 `dotnet publish -c Release`
 
+All the secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer.
+
 ## TODO
 
 It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
