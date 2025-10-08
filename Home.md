@@ -69,8 +69,6 @@ Run this command in the project directory to build a single file release (the fi
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
-Package extensions, i.e. `.umap` and `.uasset` are totally optional, but I still sometimes use them in asset lists, just for clarity.
-
 ```cmd
 @echo off
 set exe=cue4parse
