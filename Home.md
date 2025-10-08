@@ -65,8 +65,6 @@ Run this command in the project directory to build a single file release (the fi
 ### Stalker 2
 
 * Wiki: https://github.com/joric/maps/wiki/Stalker-2
-* Scripts: https://github.com/joric/stalker/blob/main/scripts/export_assets.cmd
-* Assets: https://github.com/joric/stalker/blob/main/scripts/assetlist.txt
 
 Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
 
@@ -111,8 +109,6 @@ The exporter also supports medium virtual textures (no LFS support in CUE4Parse,
 ### Supraworld
 
 * Wiki: https://github.com/joric/supraworld/wiki/
-* Script: https://github.com/joric/supraworld/blob/main/scripts/export_assets.cmd
-* Assets: https://github.com/joric/supraworld/blob/main/scripts/assetlist.txt
 
 Nothing fancy, but it can export HDR images (I convert them with [imagemagick](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and match file version with the wildcards.
 
