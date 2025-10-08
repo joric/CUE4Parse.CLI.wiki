@@ -142,7 +142,7 @@ I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalF
 
 Of course, I would also like to thank Fabian for the original [CUE4Parse](https://github.com/FabianFG/CUE4Parse) and Valentin for [FModel](https://github.com/4sval/FModel). It's rather weird that neither CUE4Parse nor FModel dont't have an official CLI or RPC support.
 
-Another tool in this ballpark would be [UnrealExporter](https://github.com/luk-gg/UnrealExporter) by luk-gg. It seems pretty advanced but has an overcomplicated config. The releases don't support new games. Haven't looked at the sources just yet.
+Another tool I tested is [UnrealExporter](https://github.com/luk-gg/UnrealExporter) by luk-gg. It seems pretty advanced but has an overcomplicated config. The releases don't support new games. Haven't looked at the sources just yet.
 
 ## References
 
