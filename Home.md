@@ -56,11 +56,11 @@ Run this command in the project directory to build a single file release (the fi
 
 ## TODO
 
+It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
+
 * Pre-unpacked assets support.
 * Multiplatform releases.
 * Asset list sections.
-
-It would be great to have the game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
 ## Examples
 
