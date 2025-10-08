@@ -148,6 +148,8 @@ Another tool I tested is [UnrealExporter](https://github.com/luk-gg/UnrealExport
 
 I would also thank MountainFlash for [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse), I used it a lot in the past but it's getting a little bit old now when most games are made in UE5.
 
+I also would like to say thank you to LongerWarrior, the author of [ZenTools](https://github.com/LongerWarrior/ZenTools) fork that works with LFS. Without that I wouldn't be able to export large virtual textures (CU4Parse still lacks LFS support).
+
 ## References
 
 * https://github.com/FabianFG/CUE4Parse Original CUE4Parse
@@ -156,3 +158,4 @@ I would also thank MountainFlash for [pyUE4Parse](https://github.com/MinshuG/pyU
 * https://github.com/cnnrduncan/CUE4Parse CUE4Parse CLI tool for Rust integration
 * https://github.com/MinshuG/pyUE4Parse CUE4Parse Python rewrite (very good, but a bit stale)
 * https://github.com/covalschi/FoxholeModel CUE4Parse-based CLI Modding toolkit for Foxhole
+* https://github.com/joric/maps/wiki/Tools Misc Tools
