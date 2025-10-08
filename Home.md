@@ -54,7 +54,7 @@ Run this command in the project directory to build a single file release (the fi
 
 `dotnet publish -c Release`
 
-All the secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer.
+All the secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer. This way you can still trim the code but you don't get import errors on umap processing.
 
 ## TODO
 
