@@ -11,23 +11,26 @@ For example, in Stalker 2, exporting all 80k umap files from FModel takes around
 ## Options
 
 ```
+Description:
+  CUE4Parse.CLI v0.0.7.0 (built with CUE4Parse 1.2.2.0)
+
 Usage:
   cue4parse [options]
 
 Options:
-  -i, --input-dir <input-dir>        Input game directory
-  -o, --output-dir <output-dir>      Output directory
-  -p, --package <package>            Package path or wildcard pattern (repeatable)
-  -c, --config <config>              Package list (repeatable)
-  -g, --game-version <game-version>  Game version [default: GAME_UE5_LATEST]
-  -k, --key <key>                    AES key in hex format (repeatable)
-  -m, --mappings <mappings>          Mappings file
-  -f, --format <format>              Output format: raw, json, csv [default: auto]
-  -l, --list                         List packages (supports csv format, if specified)
-  -y, --overwrite                    Overwrite existing files
-  -v, --verbose                      Enable verbose output
-  --version                          Show version information
-  -?, -h, --help                     Show help and usage information
+  -i, --input <input>        Input game directory
+  -o, --output <output>      Output directory
+  -p, --package <package>    Package path or wildcard pattern (repeatable)
+  -c, --config <config>      Package list (repeatable)
+  -g, --game <game>          Game version [default: GAME_UE5_LATEST]
+  -k, --key <key>            AES key in hex format (repeatable)
+  -m, --mappings <mappings>  Mappings file
+  -f, --format <format>      Output format: raw, json, csv [default: auto]
+  -l, --list                 List matching packages (supports csv)
+  -y, --yes                  Overwrite existing files
+  -v, --verbose              Enable verbose output
+  --version                  Show version information
+  -?, -h, --help             Show help and usage information
 
 
 Examples:
