@@ -32,7 +32,7 @@ Options:
 
 Examples:
   Export all package names to a text file:
-    cue4parse -i MyGame -p * -l > packages.txt
+    cue4parse -i MyGame -l > packages.txt
 
   Export a single package to stdout in json format:
     cue4parse -i MyGame -p Assets/MyAsset.uasset -f json
