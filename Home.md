@@ -11,9 +11,6 @@ For example, in Stalker 2, exporting all 80k umap files from FModel takes around
 ## Options
 
 ```
-Description:
-  CUE4Parse.CLI v0.0.7.0 (built with CUE4Parse 1.2.2.0)
-
 Usage:
   cue4parse [options]
 
