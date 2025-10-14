@@ -93,7 +93,7 @@ Another tool I tested is [UnrealExporter](https://github.com/luk-gg/UnrealExport
 
 I would also thank MountainFlash for [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse), I used it a lot in the past but it's getting a little bit old now when most games are made in UE5.
 
-I also would like to say a big thank you to LongerWarrior, the author of [ZenTools](https://github.com/LongerWarrior/ZenTools) fork that works with LFS. Without him I wouldn't be able to export large virtual textures, as CU4Parse still lacks LFS support ([#127](https://github.com/FabianFG/CUE4Parse/pull/127))).
+I also would like to say a big thank you to LongerWarrior, the author of [ZenTools](https://github.com/LongerWarrior/ZenTools) fork that works with LFS. Without him I wouldn't be able to export large virtual textures, as CU4Parse still lacks LFS support ([#127](https://github.com/FabianFG/CUE4Parse/pull/127)).
 
 ## References
 
