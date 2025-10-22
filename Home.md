@@ -85,7 +85,7 @@ Nothing fancy, but it can export HDR images (I convert them with [imagemagick](h
 
 ## Acknowledgements
 
-I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) it was the main source of inspiration for me. Great tool, it lacks BCD codec, a non-overwrite feature and image paths are broken (tried to post PR's to it but it seems abandoned).
+I would like to thank Crystal Ferrai for [Ue4Export](https://github.com/CrystalFerrai/Ue4Export) it was the main source of inspiration for me. Great tool, but lacked BCD codec, a non-overwrite feature and image paths are broken (tried to post PR's to it but it seems abandoned).
 
 Of course, I would also like to thank Fabian for the original [CUE4Parse](https://github.com/FabianFG/CUE4Parse) and Valentin for [FModel](https://github.com/4sval/FModel). It's rather weird that neither CUE4Parse nor FModel dont't have an official CLI or RPC support.
 
