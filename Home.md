@@ -1,4 +1,4 @@
-Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
+Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker 2](https://github.com/joric/maps/wiki/Stalker-2#development), [Supraworld](https://github.com/joric/supraworld/wiki/) and [SupraTools](https://github.com/joric/SupraTools/wiki/) wikis.
 
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
