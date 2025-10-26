@@ -103,4 +103,4 @@ I also would like to say a big thank you to LongerWarrior, the author of [ZenToo
 * https://github.com/cnnrduncan/CUE4Parse CUE4Parse CLI tool for Rust integration
 * https://github.com/MinshuG/pyUE4Parse CUE4Parse Python rewrite (very good, but a bit stale)
 * https://github.com/covalschi/FoxholeModel CUE4Parse-based CLI Modding toolkit for Foxhole
-* https://github.com/joric/maps/wiki/Tools Misc Tools
+* https://github.com/joric/maps/wiki/Tools map building tools
