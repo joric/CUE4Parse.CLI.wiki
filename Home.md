@@ -64,7 +64,7 @@ To delete a wrong tag:
 
 ```sh
 git tag -d cli-0.1.2
-git push --delete origin cli-0.1.2
+git push -d origin cli-0.1.2
 ```
 
 
