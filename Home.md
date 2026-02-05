@@ -61,6 +61,14 @@ git tag cli-0.1.2
 git push origin --tags
 ```
 
+To delete a tag:
+
+```sh
+git tag -d cli-0.1.2
+git push --delete origin cli-0.1.2
+```
+
+
 ## TODO
 
 It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
