@@ -56,9 +56,8 @@ I also update release version in `CUE4Parse.CLI.csproj` each time it gets publis
 There's also a github automation to build and add a new release of the "cli" branch from github actions (hooked to cli-* tags):
 
 ```sh
-# git tag -d cli-0.1.2 && git push -d origin cli-0.1.2 # deletes tag if needed
-git tag cli-0.1.2 # tags the commit locally
-git push origin cli-0.1.2 # triggers the release
+# git tag -d cli-0.1.2 && git push -d origin cli-0.1.2 # deletes wrong tag if needed
+git tag cli-0.1.2 && git push origin cli-0.1.2 # tags the last commit and triggers the release
 ```
 
 ## TODO
