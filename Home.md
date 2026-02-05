@@ -58,10 +58,10 @@ Or build and add a new release from github actions:
 ```sh
 git checkout cli
 git tag cli-0.1.2
-git push origin --tags
+git push origin cli-0.1.2
 ```
 
-To delete a tag:
+To delete a wrong tag:
 
 ```sh
 git tag -d cli-0.1.2
