@@ -57,7 +57,7 @@ There's also a github automation to build and add a new release of the "cli" bra
 
 ```sh
 # git tag -d cli-0.1.2 && git push -d origin cli-0.1.2 # deletes wrong tag if needed
-git tag cli-0.1.2 && git push origin cli-0.1.2 # tags the last commit and triggers the release
+git tag cli-0.1.2 && git push origin cli-0.1.2 # tags the last commit and triggers release
 ```
 
 ## TODO
