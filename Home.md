@@ -57,7 +57,7 @@ There's also a github automation to build and add a new release of the "cli" bra
 
 ```sh
 git tag cli-0.1.2
-git push origin cli-0.1.2
+git push --tags
 ```
 
 To delete a wrong tag:
