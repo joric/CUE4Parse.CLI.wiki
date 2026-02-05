@@ -53,7 +53,7 @@ The secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuf
 
 I also update release version in `CUE4Parse.CLI.csproj` each time it gets published.
 
-The "cli" branch also supports GitHub Actions to build a new release (hooked to cli-* tags):
+It also supports GitHub Actions to build a new release (hooked to cli-* tags):
 
 ```sh
 # git tag -d cli-0.1.2 && git push -d origin cli-0.1.2 # deletes wrong tag if needed
