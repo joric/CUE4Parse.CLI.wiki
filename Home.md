@@ -53,7 +53,7 @@ The secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuf
 
 I also update release version in `CUE4Parse.CLI.csproj` each time it gets published.
 
-Or build and add a new release from github actions:
+You can also build and add a new release from github actions:
 
 ```sh
 git checkout cli
