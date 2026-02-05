@@ -1,5 +1,7 @@
 Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/joric/stalker/wiki), [Supraworld](https://github.com/joric/supraworld/wiki/), and [SupraTools](https://github.com/joric/SupraTools/wiki/) wikis.
 
+## Download
+
 * Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/latest
 
 ## Disclaimer
