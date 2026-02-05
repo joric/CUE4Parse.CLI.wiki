@@ -53,6 +53,14 @@ The secret is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuf
 
 I also update release version in `CUE4Parse.CLI.csproj` each time it gets published.
 
+Or build and add a new release from github actions:
+
+```sh
+git checkout cli
+git tag cli-v1.4.0
+git push origin cli-v1.4.0
+```
+
 ## TODO
 
 It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
