@@ -57,8 +57,8 @@ Or build and add a new release from github actions:
 
 ```sh
 git checkout cli
-git tag cli-v1.4.0
-git push origin cli-v1.4.0
+git tag cli-0.1.2
+git push origin --tags
 ```
 
 ## TODO
