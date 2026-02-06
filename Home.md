@@ -59,7 +59,7 @@ The "cli" branch also supports GitHub Actions to build a new release (hooked to 
 
 ```sh
 git tag -d <tagname> && git push -d <tagname> # delete wrong tag if needed
-git tag <tagname> && git push --tags # tag the last commit and trigger actions
+git tag <tagname> && git push --tags # tag the last commit and release
 ```
 
 ## TODO
