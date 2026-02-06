@@ -58,8 +58,8 @@ I also update working version in `CUE4Parse.CLI.csproj` each time the release ge
 The "cli" branch also supports GitHub Actions to build a new release (hooked to cli-* tags):
 
 ```sh
-# git tag -d cli-0.1.2 && git push -d origin cli-0.1.2 # deletes wrong tag if needed
-git tag cli-0.1.2 && git push --tags # tags the last commit and triggers release
+# git tag -d <tagname> && git push -d <tagname> # deletes wrong tag if needed
+git tag <tagname> && git push --tags # tags the last commit and triggers release
 ```
 
 ## TODO
