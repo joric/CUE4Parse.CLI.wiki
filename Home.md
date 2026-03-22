@@ -53,8 +53,6 @@ Run this command in the project directory to build a single file release (the fi
 
 All the packaging settings is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer. This way you can still trim the code but you don't get import errors on json conversion.
 
-I also update working version in `CUE4Parse.CLI.csproj` each time the release gets published.
-
 It also supports GitHub Actions to build a new release (hooked to cli-* tags, e.g. "cli-0.1.2"):
 
 ```sh
