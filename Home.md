@@ -2,7 +2,7 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/jori
 
 ## Download
 
-* Latest binary release: https://github.com/joric/CUE4Parse.CLI/releases/latest
+* Binary releases: https://github.com/joric/CUE4Parse.CLI/releases/
 
 ## Disclaimer
 
