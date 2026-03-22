@@ -63,12 +63,11 @@ The build action cuts cli- prefix and runs publish with a cli version (e.g. `dot
 
 ## TODO
 
-It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
-
 * Stdout support.
 * Pre-unpacked assets support.
 * Multiplatform releases.
 * Asset list sections.
+* It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
 ## Examples
 
