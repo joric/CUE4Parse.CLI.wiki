@@ -10,7 +10,7 @@ Neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting ted
 
 E.g., in Stalker 2, exporting 80k maps from FModel takes around 2 hours and 70 GB, but if you have a list of a few hundred segments, it's almost instant. It exports files in parallel and can skip existing files to speed up the export.
 
-Also you're not vendor locked to this CLI tool, you can use FModel to export the same formats if you prefer manual labour.
+You're not vendor locked to this CLI tool, you can use FModel to export the same formats if you prefer manual labour.
 
 ## Usage
 
