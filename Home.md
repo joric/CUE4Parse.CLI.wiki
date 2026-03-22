@@ -61,7 +61,7 @@ It also supports GitHub Actions to build a new release (hooked to cli-* tags, e.
 git tag <tagname> && git push origin <tagname> # tag the last commit and publish release (-d to delete tags if needed)
 ```
 
-The build action cuts cli- prefix and runs publish with a custom cli version (e.g. `dotnet publish -c Release -p:CliVersion=0.1.2`).
+The build action cuts cli- prefix and runs publish with a cli version (e.g. `dotnet publish -c Release -p:CliVersion=0.1.2`).
 
 ## TODO
 
