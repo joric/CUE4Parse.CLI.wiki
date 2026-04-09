@@ -8,7 +8,7 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/jori
 
 Neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting tedious, awkward, and frustrating. I built this tool so I wouldn't have to write custom tools for every game or rely solely on a GUI. It supports converting files from lists and wildcard patterns, exports data in parallel, and can skip existing files to speed up the export.
 
-You would not be vendor-locked to this tool - you get the same formats with the FModel GUI, it just takes longer. For example, in Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you have a known list of just a few hundred referenced files, the process is almost instant.
+You aren't vendor-locked to this tool - you get the same formats with the FModel GUI, it just takes longer. For example, in Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you have a known list of just a few hundred referenced files, the process is almost instant.
 
 ## Usage
 
