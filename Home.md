@@ -8,8 +8,6 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/jori
 
 Neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting tedious, awkward, and frustrating. I built this tool so I wouldn't have to write custom tools for every game or rely solely on a GUI. It supports converting files from lists and wildcard patterns, exports data in parallel, and can skip existing files to speed up the export.
 
-You aren't vendor-locked to this tool - you get the same export formats with the FModel GUI, it just takes longer. For example, in Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you have a known list of just a few hundred referenced files, the process is almost instant.
-
 ## Usage
 
 ```
@@ -84,6 +82,8 @@ Section headers don't serve any function yet, they are just for clarity.
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
 The exporter also supports medium virtual textures (no LFS support in CUE4Parse, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
+
+You aren't vendor-locked to this tool - you get the same export formats with the FModel GUI, it just takes longer. For example, in Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you have a known list of just a few hundred referenced files, the process is almost instant.
 
 ### Supraworld
 
