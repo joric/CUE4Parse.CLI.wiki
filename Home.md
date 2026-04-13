@@ -6,7 +6,7 @@ Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/jori
 
 ## Disclaimer
 
-Neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting tedious, awkward, and frustrating. I built this tool so I wouldn't have to write custom tools for every game or rely solely on a GUI. It supports converting files from lists and wildcard patterns, exports data in parallel, and can skip existing files to speed up the export. You aren't vendor-locked to this tool - you get the same export formats with the FModel GUI.
+Neither CUE4Parse nor FModel had CLI or RPC interfaces, which made exporting tedious, awkward, and frustrating. I built this tool so I wouldn't have to write custom tools for every game or rely solely on a GUI. It supports converting files from lists and wildcard patterns, exports data in parallel, and can skip existing files to speed up the export. You aren't vendor-locked to this tool - you get the same export formats with the FModel GUI, it just less fun and takes longer.
 
 ## Usage
 
