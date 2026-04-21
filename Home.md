@@ -61,7 +61,7 @@ git tag <tagname> && git push origin <tagname> # tag the last commit and publish
 
 The build action cuts cli- prefix and runs publish with a cli version (e.g. `dotnet publish -c Release -p:CliVersion=0.1.2`).
 
-The easiest way is to create a new release on GitHub and assign a cli tag to it, triggering the action. It adds binary automatically.
+The easiest way is to create a new release on GitHub with a new cli tag. It triggers the action and adds binary automatically.
 
 ## TODO
 
