@@ -56,7 +56,7 @@ All the packaging settings is in `CUE4Parse.CLI.csproj`. You do the usual single
 It also supports GitHub Actions to build a new release (hooked to cli-* tags, e.g. "cli-0.1.2").
 The build action cuts cli- prefix and runs publish with a cli version (e.g. `dotnet publish -c Release -p:CliVersion=0.1.2`).
 
-The intended way is to use GitHub releases section, publish with `cli-*` tag to invoke build action that appends binary.
+The intended way is to use GitHub releases section, publish with `cli-*` tag to invoke build action that appends binary file.
 
 ## TODO
 
