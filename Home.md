@@ -115,3 +115,4 @@ I also would like to say a big thank you to LongerWarrior, the author of [ZenToo
 * https://github.com/MinshuG/pyUE4Parse CUE4Parse Python rewrite (very good, but a bit stale)
 * https://github.com/covalschi/FoxholeModel CUE4Parse-based CLI Modding toolkit for Foxhole
 * https://github.com/joric/maps/wiki/Tools map building tools
+* https://github.com/Buckminsterfullerene02/UE-Modding-Tools/blob/main/README.md (a large collection of tools)
