@@ -65,7 +65,7 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 ## Options
 ### Game Version
 
-It is required for the game version to match the game binary (e.g. `-g GAME_UE5_6`), fallback to `GAME_UE5_LATEST` rarely works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's unreliable.
+It is required for the game version to match the game binary (e.g. `-g GAME_UE5_6`), fallback to `GAME_UE5_LATEST` rarely works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
 ### Asset Lists
 
