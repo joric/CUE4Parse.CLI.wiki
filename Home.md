@@ -74,7 +74,7 @@ Section headers don't serve any function yet, they are just for clarity. You can
 
 ### Mappings
 
-Mapping files (*.usmap) are mandatory for successful parsing. They are usually made with UE4SS (Dampers - Generate .usmap file). Read [SupraTools](https://github.com/joric/SupraTools/wiki) wiki about UE4SS.
+Mapping files (*.usmap) are mandatory for decoding binary resources. They are usually made with UE4SS (Dampers - Generate .usmap file). Read [SupraTools](https://github.com/joric/SupraTools/wiki) wiki about UE4SS.
 
 ## Examples
 
