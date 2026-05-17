@@ -65,15 +65,15 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 
 ## Examples
 
+Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
+Section headers don't serve any function yet, they are just for clarity.
+
 ### Stalker 2
 
 * Wiki: https://github.com/joric/stalker/wiki
 * Scripts: https://github.com/joric/stalker/blob/main/scripts/
 
 In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you know list of just a few hundred referenced files, the process is almost instant. 
-
-Asset lists support ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) and wildcards (* and ?). Paths without wildcards are processed much faster (especially for large games with many files).
-Section headers don't serve any function yet, they are just for clarity.
 
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
