@@ -45,16 +45,6 @@ Examples:
 
 ```
 
-## Building
-
-Run this command in the project directory to build a single file release (the file is copied to the `publish` folder):
-
-`dotnet publish -c Release`
-
-All the packaging settings is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer. This way you can still trim the code but you don't get import errors on json conversion.
-
-GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0.1.2`). The action strips the `cli-` prefix and passes the version to `dotnet publish -p:CliVersion=<version>`. To use this workflow, create a GitHub Release with a `cli-*` tag. The action will build and attach the binary to the published release automatically. This is the intended way to add binaries.
-
 ## TODO
 
 * Stdout support.
@@ -155,6 +145,16 @@ Supraworld/Plugins/Supra/PlayerMap/Content/Textures/T_SupraworldMapV?Q?.uasset
 *Abilities*/Equipment_*.uasset
 *Material*.uasset
 ```
+
+## Building
+
+Run this command in the project directory to build a single file release (the file is copied to the `publish` folder):
+
+`dotnet publish -c Release`
+
+All the packaging settings is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer. This way you can still trim the code but you don't get import errors on json conversion.
+
+GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0.1.2`). The action strips the `cli-` prefix and passes the version to `dotnet publish -p:CliVersion=<version>`. To use this workflow, create a GitHub Release with a `cli-*` tag. The action will build and attach the binary to the published release automatically. This is the intended way to add binaries.
 
 ## Acknowledgements
 
