@@ -62,18 +62,19 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 * Multiplatform releases.
 * Asset list sections.
 
-## Asset Lists
+## Options
+### Game Version
+
+It is required for the game version to match the game binary (e.g. -g GAME_UE5_6), fallback to GAME_UE5_LATEST almost never works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's unreliable.
+
+### Asset Lists
 
 Asset lists (a collection of -p options) support wildcards (* and ?) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed much faster (especially for large games with many files).
 Section headers don't serve any function yet, they are just for clarity.
 
-## Mappings
+### Mappings
 
 Mapping files (*.usmap) are usually made with UE4SS (Dampers - Generate .usmap file). Read [SupraTools](https://github.com/joric/SupraTools/wiki) wiki about UE4SS.
-
-## Game Version
-
-It is required for the game version to match the game binary (e.g. -g GAME_UE5_6), fallback to GAME_UE5_LATEST almost never works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's unreliable.
 
 ## Examples
 
