@@ -60,7 +60,7 @@ It is required for the game version to match the game binary (e.g. `-g GAME_UE5_
 ### Package List
 
 Package list (`-c` config, a collection of `-p` options) supports wildcards (`*` and `?`) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed faster (especially for large games with many files).
-Section headers don't serve any function yet, they are just for clarity. You can dump asset list with `-l` and reuse it on export.
+Section headers don't serve any function yet, they are just for clarity. You can dump package list with `-l` and reuse it on export.
 
 ### Mappings
 
