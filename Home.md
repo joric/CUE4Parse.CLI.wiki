@@ -78,7 +78,7 @@ In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and
 
 Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
 
-The exporter also supports medium virtual textures (no LFS support in CUE4Parse, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
+CUE4Parse also supports small virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
 * export_assets.cmd:
 
