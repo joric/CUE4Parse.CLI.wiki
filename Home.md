@@ -55,7 +55,7 @@ Examples:
 ## Options
 ### Game Version
 
-It is required for the game version to match the game binary (e.g. `-g GAME_UE5_6`), fallback to `GAME_UE5_LATEST` rarely works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
+Game version (e.g. `-g GAME_UE5_6`) is required to match the game binary. There is fallback to `GAME_UE5_LATEST`, but it rarely works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
 ### Package List
 
