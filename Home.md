@@ -83,8 +83,8 @@ The exporter also supports medium virtual textures (no LFS support in CUE4Parse,
 
 ```cmd
 @echo off
-set exe=cue4parse
 
+set exe=cue4parse
 set out=C:\Temp\Exports
 set root=E:\Games\S.T.A.L.K.E.R. 2.Heart.of.Chornobyl.Ultimate.Editon
 set mappings=%root%\Stalker2.usmap
@@ -126,7 +126,6 @@ Nothing fancy, but it can export HDR images (I convert them with [imagemagick](h
 
 set root=E:\Games\Supraworld
 set out=C:\Temp\Exports
-
 set opt=-i "%root%" -m "%root%\Mappings.usmap" -g GAME_UE5_6 -o "%out%"
 
 cue4parse %opt% -c assetlist.txt
