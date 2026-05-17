@@ -79,7 +79,7 @@ Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6),
 
 The exporter also supports medium virtual textures (no LFS support in CUE4Parse, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
-`export_assets.cmd`:
+* export_assets.cmd:
 
 ```cmd
 @echo off
@@ -98,9 +98,9 @@ if exist missing_files.txt (
 )
 ```
 
-`assetlist.txt`:
+* assetlist.txt:
 
-```txt
+```
 [Text]
 Stalker2/Content/_Stalker_2/maps/_Stalker2_WorldMap/WorldMap_WP.umap
 
@@ -119,7 +119,7 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 
 Nothing fancy, but it can export HDR images (I convert them with [imagemagick](https://github.com/joric/supraworld/blob/main/scripts/convert_hdr.cmd)) and match file version with the wildcards.
 
-`export_assets.cmd`:
+* export_assets.cmd:
 
 ```cmd
 @echo off
@@ -132,9 +132,9 @@ set opt=-i "%root%" -m "%root%\Mappings.usmap" -g GAME_UE5_6 -o "%out%"
 cue4parse %opt% -c assetlist.txt
 ```
 
-`assetlist.txt`:
+* assetlist.txt:
 
-```txt
+```
 [Text]
 Supraworld/Plugins/GameFeatures/Supraworld/Supraworld/Content/Maps/Supraworld.umap
 
