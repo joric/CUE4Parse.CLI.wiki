@@ -57,9 +57,9 @@ Examples:
 
 It is required for the game version to match the game binary (e.g. `-g GAME_UE5_6`), fallback to `GAME_UE5_LATEST` rarely works. It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
-### Asset Lists
+### Package List
 
-Asset lists (a collection of `-p` options) support wildcards (`*` and `?`) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed much faster (especially for large games with many files).
+Package lists (collections of `-p` options) support wildcards (`*` and `?`) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed much faster (especially for large games with many files).
 Section headers don't serve any function yet, they are just for clarity. You can dump full asset list with `-l` option and reuse it for export.
 
 ### Mappings
