@@ -63,11 +63,13 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 * Asset list sections.
 * It would be great to have game version autodetect but it needs exe scanning as in UE4SS, and it's still unreliable.
 
-## Examples
+## Asset Lists
 
 Asset lists (a collection of -p options) support wildcards (* and ?) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed faster (especially for large games with many files).
 Section headers don't serve any function yet, they are just for clarity.
 Mapping files are usually made with UE4SS (Dampers - Generate .usmap file).
+
+## Examples
 
 ### Stalker 2
 
