@@ -64,7 +64,7 @@ Section headers don't serve any function yet, they are just for clarity. You can
 
 ### Mappings
 
-Mapping files (`-m`, *.usmap) are mandatory for decoding the game content. They are usually made with UE4SS (Dampers - Generate .usmap file). Read [SupraTools](https://github.com/joric/SupraTools/wiki) wiki about UE4SS.
+Mapping files (`-m`, *.usmap) are mandatory for decoding the game content. It's easy to make with UE4SS (Dampers - Generate .usmap file). Read [SupraTools](https://github.com/joric/SupraTools/wiki) wiki about UE4SS. There's a big collection of mapping files [here](https://github.com/TheNaeem/Unreal-Mappings-Archive).
 
 ## Examples
 
