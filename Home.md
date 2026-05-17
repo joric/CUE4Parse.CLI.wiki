@@ -65,7 +65,7 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 
 ## Examples
 
-Asset lists (a collection of -p options) support wildcards (* and ?) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)) . Paths without wildcards are processed much faster (especially for large games with many files).
+Asset lists (a collection of -p options) support wildcards (* and ?) and ini-like headers (unused for now, remained from [Ue4Export](https://github.com/CrystalFerrai/Ue4Export)). Paths without wildcards are processed faster (especially for large games with many files).
 Section headers don't serve any function yet, they are just for clarity.
 Mapping files are usually made with UE4SS (Dampers - Generate .usmap file).
 
