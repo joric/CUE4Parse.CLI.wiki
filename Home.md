@@ -149,7 +149,7 @@ Run this command in the project directory to build a single file release (the fi
 
 All the packaging settings is in `CUE4Parse.CLI.csproj`. You do the usual single-exe binary stuff but exclude `CUE4Parse` and `Newtonsoft.Json` from Trimmer. This way you can still trim the code but you don't get import errors on json conversion.
 
-GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0.1.2`). The action strips the `cli-` prefix and passes the version to `dotnet publish -p:CliVersion=<version>`. To use this workflow, create a GitHub Release with a `cli-*` tag. The action will build and attach the binary to the published release automatically. It is the intended way to attach binaries.
+GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0.1.2`). The action strips the `cli-` prefix and passes the version to `dotnet publish -p:CliVersion=<version>`. To use this workflow, create a GitHub Release with a `cli-*` tag. The action will build and attach the binary to the published release automatically. It is the intended way to add binaries.
 
 ## TODO
 
