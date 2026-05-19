@@ -102,7 +102,7 @@ Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
 
 * Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download them from [nexus](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
-* CUE4Parse also supports small virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
+* CUE4Parse supports small virtual textures (can't load 64k, no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
 ### Supraworld
 
