@@ -67,7 +67,7 @@ Mapping files (`-m`, *.usmap) are mandatory for decoding the game content. It's 
 * Wiki: https://github.com/joric/stalker/wiki
 * Scripts: https://github.com/joric/stalker/blob/main/scripts/
 
-In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you know list of just a few hundred referenced files, the process is almost instant. The `missing_files.txt` list is generated from `WorldMap_WP.json` by helper scripts so there are 2 passes required.
+In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you know list of a few hundred referenced files, it's near-instant. The `missing_files.txt` generated from `WorldMap_WP.json` by helper scripts.
 
 * export_assets.cmd:
 
