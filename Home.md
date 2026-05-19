@@ -67,11 +67,7 @@ Mapping files (`-m`, *.usmap) are mandatory for decoding the game content. It's 
 * Wiki: https://github.com/joric/stalker/wiki
 * Scripts: https://github.com/joric/stalker/blob/main/scripts/
 
-In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you know list of just a few hundred referenced files, the process is almost instant. 
-
-Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
-
-CUE4Parse also supports small virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
+In Stalker 2, exporting 80,000 map segments from FModel takes around 2 hours and 70 GB, but if you know list of just a few hundred referenced files, the process is almost instant. The `missing_files.txt` list is generated from `WorldMap_WP.json` by helper scripts so there are 2 passes required.
 
 * export_assets.cmd:
 
@@ -104,6 +100,10 @@ Stalker2/Content/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/*
 [Raw]
 Stalker2/Content/GameLite/*GameData*/*.cfg
 ```
+
+Most of proprietary Stalker 2 configs are now packed into `cfg.bin` (since 1.6), but you can download the unpacked files [here](https://www.nexusmods.com/stalker2heartofchornobyl/mods/1653).
+
+CUE4Parse also supports small virtual textures (no LFS support, see [#127](https://github.com/FabianFG/CUE4Parse/pull/127), use [vt_simple.py](https://github.com/joric/stalker/blob/main/scripts/vt_simple.py) for large VT).
 
 ### Supraworld
 
