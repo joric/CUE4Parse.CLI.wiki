@@ -1,4 +1,4 @@
-Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/joric/stalker/wiki), [Supraworld](https://github.com/joric/supraworld/wiki/), and [SupraTools](https://github.com/joric/SupraTools/wiki/) wikis.
+Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/joric/stalker/wiki), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki/) and [Subnautica](https://github.com/joric/subnautica/wiki) wikis.
 
 ## Download
 
