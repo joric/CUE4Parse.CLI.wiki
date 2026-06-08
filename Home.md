@@ -168,7 +168,6 @@ GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0
 
 ## TODO
 
-* Stdout support.
 * Pre-unpacked assets support.
 * Multiplatform releases.
 * Asset list sections.
@@ -188,7 +187,7 @@ I also would like to say a big thank you to LongerWarrior, the author of [ZenToo
 Also big thanks to all who forked and improved this project over the time.
 
 * [jules43](https://github.com/jules43) for localization export support
-* [Corgano](https://github.com/Corgano) for pak support and command line support.
+* [Corgano](https://github.com/Corgano) for pak support and stdout support.
 
 ## References
 
