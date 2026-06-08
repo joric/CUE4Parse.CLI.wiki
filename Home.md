@@ -16,30 +16,45 @@ Usage:
   cue4parse [options]
 
 Options:
-  -i, --input <input>        Input game directory
-  -o, --output <output>      Output directory
-  -p, --package <package>    Package path or wildcard pattern (repeatable)
-  -c, --config <config>      Package list (repeatable)
-  -g, --game <game>          Game version [default: GAME_UE5_LATEST]
-  -k, --key <key>            AES key in hex format (repeatable)
-  -m, --mappings <mappings>  Mappings file
-  -f, --format <format>      Output format: raw, json, csv [default: auto]
-  -l, --list                 List matching packages (supports csv)
-  -y, --yes                  Overwrite existing files
-  -v, --verbose              Enable verbose output
-  --version                  Show version information
-  -?, -h, --help             Show help and usage information
+  -i, --input <input>                  Input game directory
+  --pak <pak>                          Single .pak file to process (no directory scanning)
+  -o, --output <output>                Output directory (optional for list/json/csv modes)
+  -p, --package <package>              Package path or wildcard pattern (repeatable)
+  -c, --config <config>                Package list (repeatable)
+  -g, --game <game>                    Game version [default: GAME_UE5_LATEST]
+  -k, --key <key>                      AES key in hex format (repeatable)
+  -m, --mappings <mappings>            Mappings file
+  -f, --format <format>                Output format: raw, json, csv, png [default: auto]
+  -l, --list                           List matching packages (supports csv)
+  -y, --yes                            Overwrite existing files
+  -v, --verbose                        Enable verbose output
+  --mesh-format <mesh-format>          Mesh format: ActorX (psk), Gltf2 (glb), UEFormat (uemodel), OBJ [default: ActorX]
+  --anim-format <anim-format>          Animation format: ActorX (psa), UEFormat (ueanim) [default: ActorX]
+  --texture-format <texture-format>    Texture format: Png, Jpeg, Tga, Dds [default: Png]
+  --material-format <material-format>  Material format: FirstLayer, AllLayersNoRef, AllLayers [default: AllLayersNoRef]
+  --lod-format <lod-format>            LOD format: FirstLod, AllLods [default: AllLods]
+  --socket-format <socket-format>      Socket format: Bone, Socket, None [default: Bone]
+  --nanite-format <nanite-format>      Nanite format: OnlyNaniteLOD, OnlyNormalLODs, AllLayersNaniteFirst, AllLayersNaniteLast [default: AllLayersNaniteFirst]
+  --export-morph-targets               Export morph targets [default: True]
+  --export-materials                   Export materials with meshes [default: True]
+  --export-hdr-as-hdr                  Export HDR textures as .hdr [default: True]
+  --compression <compression>          Compression: None, GZIP, ZSTD [default: None]
+  --version                            Show version information
+  -?, -h, --help                       Show help and usage information
 
 
 Examples:
-  Export all package names to a text file:
-    cue4parse -i MyGame -l > packages.txt
+  List all packages:
+    cue4parse -i MyGame -l
+
+  Process a single .pak file (no directory needed):
+    cue4parse --pak MyMod.pak -o Exports -m Mappings.usmap -g GAME_UE5_1
 
   Export a single package to stdout in json format:
     cue4parse -i MyGame -p Assets/MyAsset.uasset -f json
 
-  Export multiple packages matching wildcard patterns to a directory:
-    cue4parse -i MyGame -p */Textures* -p */Icons* -o Exports
+  Export with PSK meshes and PSA animations:
+    cue4parse -i MyGame -p */SkeletalMeshes/* -o Exports --mesh-format ActorX --anim-format ActorX
 
   Export packages from list, overwrite existing files:
     cue4parse -i MyGame -c packages.txt -o Exports -y
@@ -169,6 +184,13 @@ Another tool I tested is [UnrealExporter](https://github.com/luk-gg/UnrealExport
 I would also thank MountainFlash for [pyUE4Parse](https://github.com/MinshuG/pyUE4Parse), I used it a lot in the past but it's getting a little bit old now when most games are made in UE5.
 
 I also would like to say a big thank you to LongerWarrior, the author of [ZenTools](https://github.com/LongerWarrior/ZenTools) fork that works with LFS. Without this I wouldn't be able to export large virtual textures, as CU4Parse still lacks LFS support ([#127](https://github.com/FabianFG/CUE4Parse/pull/127)).
+
+Also big thanks to all who forked and improved this project over the time.
+
+* @jules43 for localization export support
+* @Corgano for pak support and command line support.
+
+And others.
 
 ## References
 
