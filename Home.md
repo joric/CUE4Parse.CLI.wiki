@@ -190,8 +190,6 @@ Also big thanks to all who forked and improved this project over the time.
 * @jules43 for localization export support
 * @Corgano for pak support and command line support.
 
-And others.
-
 ## References
 
 * https://github.com/FabianFG/CUE4Parse Original CUE4Parse
