@@ -186,8 +186,8 @@ I also would like to say a big thank you to LongerWarrior, the author of [ZenToo
 
 Also big thanks to all who forked and improved this project over the time.
 
-* [jules43](https://github.com/jules43) for bugfixes and localization export support
-* [Corgano](https://github.com/Corgano) for pak support and stdout support.
+* [jules43](https://github.com/jules43) for bugfixes and localization export support.
+* [Corgano](https://github.com/Corgano) for more export options, pak support and stdout support.
 
 ## References
 
