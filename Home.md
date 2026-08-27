@@ -30,6 +30,8 @@ Options:
   -l, --list                           List matching packages (supports csv)
   -y, --yes                            Overwrite existing files
   -v, --verbose                        Enable verbose output
+  --version                            Show version information
+  -?, -h, --help                       Show help and usage information
 
 Advanced options:
   --mesh-format <mesh-format>          Mesh format: ActorX (psk), Gltf2 (glb), UEFormat (uemodel), OBJ [default: ActorX]
@@ -43,8 +45,6 @@ Advanced options:
   --export-materials                   Export materials with meshes [default: True]
   --export-hdr-as-hdr                  Export HDR textures as .hdr [default: True]
   --compression <compression>          Compression: None, GZIP, ZSTD [default: None]
-  --version                            Show version information
-  -?, -h, --help                       Show help and usage information
 
 
 Examples:
