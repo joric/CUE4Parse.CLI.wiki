@@ -30,6 +30,8 @@ Options:
   -l, --list                           List matching packages (supports csv)
   -y, --yes                            Overwrite existing files
   -v, --verbose                        Enable verbose output
+
+Advanced options:
   --mesh-format <mesh-format>          Mesh format: ActorX (psk), Gltf2 (glb), UEFormat (uemodel), OBJ [default: ActorX]
   --anim-format <anim-format>          Animation format: ActorX (psa), UEFormat (ueanim) [default: ActorX]
   --texture-format <texture-format>    Texture format: Png, Jpeg, Tga, Dds [default: Png]
