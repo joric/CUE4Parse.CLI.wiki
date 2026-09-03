@@ -75,7 +75,7 @@ All the packaging settings are in `CUE4Parse.CLI.csproj`. It does the usual sing
 
 GitHub Actions supports automated builds for tags matching `cli-*` (e.g., `cli-0.1.2`). The action strips the `cli-` prefix and passes the version to `dotnet publish -p:CliVersion=<version>`. To use this workflow, create a GitHub Release with a `cli-*` tag. The action will build and attach the binary to the published release automatically. It is the intended way to add binaries.
 
-Publishing a new release is very easy now. Merge with master (do not discard commits). Create a release with new tag, it builds and publishes binaries on github automatically.
+So, publishing a new release is very easy now. Merge with master (do not discard commits). Create a release with new tag, it builds and publishes binaries on github automatically.
 
 ## Glossary
 
