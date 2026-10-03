@@ -1,6 +1,6 @@
 Welcome to the CUE4Parse.CLI wiki! Also see my [Stalker](https://github.com/joric/stalker/wiki), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki/) and [Subnautica](https://github.com/joric/subnautica/wiki) wikis.
 
-* **New!** check out a Python version - cross-platform, lightweight, scriptable and self-updating: [CUE4Parse-Python](https://github.com/joric/CUE4Parse-Python).
+* **New!** check out a Python version - cross-platform, lightweight, scriptable and self-updating: [CUE4Parse-Python wiki](https://github.com/joric/CUE4Parse-Python/wiki).
 
 ## Download
 
